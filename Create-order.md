@@ -1,7 +1,7 @@
 # API
 `/pizza/orders`
 * Method: POST
-* JSON body example
+* Required JSON body example
 ````javascript
 {
 	"userInfo":
