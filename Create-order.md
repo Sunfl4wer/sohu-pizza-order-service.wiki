@@ -4,8 +4,8 @@
 * Required JSON body example
 ````javascript
 {
-	"userInfo":
-	{
+    "userInfo":
+    {
         "name" : "Son Nguyen",
         "email" : "sunfl4wer@gmail.com",
         "phoneNumber" : "0389875270",
