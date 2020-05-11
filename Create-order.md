@@ -81,6 +81,7 @@
 * Return HTTP 200 (OK)
 * Set the Content-Type, request in the header
 * Data with content: "Order Created Successfully!"
+* Links with "self" relation
 ### Example
 ````javascript
 {
