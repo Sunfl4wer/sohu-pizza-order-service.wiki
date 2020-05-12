@@ -78,7 +78,7 @@
 ````
 # Contract
 ## Success Response
-* Return HTTP 200 (OK)
+* Return HTTP 201 (OK)
 * Set the Content-Type, request in the header
 * Data with content: "Order Created Successfully!"
 * Links with "self" relation
