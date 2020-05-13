@@ -1,7 +1,23 @@
 # API
 `/pizza/orders`
 * Method: POST
-* Required JSON body example
+* Required JSON body consists of:
+````javascript
+{
+    "userInfo":
+    {
+        "name" : name of the user, // *REQUIRED*
+        "email" : email of the user, // *REQUIRED*
+        "phoneNumber" : phone number of the user, // *REQUIRED*
+        "address" : street address, // *REQUIRED*
+        "method": paymen method, // *REQUIRED*
+        "cardNumber": credit card number, // *REQUIRED IF PAYMENT METHOD IS "Credit card"*
+        "nameOnCard": name on card, // *REQUIRED IF PAYMENT METHOD IS "Credit card"*
+        "expire": expiration date, // *REQUIRED IF PAYMENT METHOD IS "Credit card"*
+        "security": security code // *REQUIRED IF PAYMENT METHOD IS "Credit card"*
+    },
+    "cartInfo": information for the products in cart
+````
 1. Credit Card
 ````javascript
 {
