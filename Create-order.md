@@ -25,7 +25,7 @@
     {
         "name" : "Son Nguyen",
         "email" : "sunfl4wer@gmail.com",
-        "phoneNumber" : "0389875270",
+        "phoneNumber" : "0376547202",
         "address" : "68/54 Dong Nai, p 13, q 10, tp HCM",
         "method": "creditCard",
         "cardNumber": "123456",
